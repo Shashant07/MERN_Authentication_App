@@ -31,19 +31,10 @@ const techData = [
 const Technologies = () => {
   return (
     <section className="technologies-section">
-      <h2 className="technologies-title">Our Tech Stack</h2>
+      <h2 className="technologies-title">About the Project</h2>
       <div className="technologies-container">
-        {techData.map((tech, index) => (
-          <div className="technology-card" key={index}>
-            <img
-              src={tech.image}
-              alt={tech.name}
-              className="technology-image"
-            />
-            <h3 className="technology-name">{tech.name}</h3>
-            <p className="technology-description">{tech.description}</p>
-          </div>
-        ))}
+        <p>This MERN Authentication System demonstrates how to implement secure and production-ready authentication workflows in full-stack web applications. It supports email and OTP-based verification, protected routes, and token-based authorization while maintaining a clean and extensible codebase.</p>
+        <p>Ideal for developers looking to understand real-world authentication patterns or integrate a reliable auth system into their own applications.</p>
       </div>
     </section>
   );

@@ -3,11 +3,8 @@ import "../styles/Footer.css";
 import { Link } from "react-router-dom";
 
 // Social icons
-import fb from "../assets/fb.png";
-import yt from "../assets/yt.png";
 import git from "../assets/git.png";
 import linkedin from "../assets/linkedin.png";
-import shield from "../assets/shield.svg";
 
 const Footer = () => {
   return (
@@ -16,12 +13,7 @@ const Footer = () => {
         {/* Updated Left Corner */}
         <div className="footer-logo animated-logo">
           <div className="logo-heading">
-            <img
-              src={shield}
-              alt="Secure"
-              className="logo-icon"
-            />
-            <h2>Secure MERN Auth</h2>
+            <h2>MERN Stack Authentication System</h2>
           </div>
           <p>
             Empower your apps with seamless authentication and modern MERN
@@ -34,10 +26,10 @@ const Footer = () => {
           <h3>Follow Me</h3>
           <div className="social-icons">
 
-            <Link to="YOUR_LINKEDIN_URL" target="_blank" className="social-link">
+            <Link to="https://in.linkedin.com/in/shashant07" target="_blank" className="social-link">
               <img src={linkedin} alt="LinkedIn" />
             </Link>
-            <Link to="YOUR_GITHUB_URL" target="_blank" className="social-link">
+            <Link to="https://github.com/Shashant07" target="_blank" className="social-link">
               <img src={git} alt="GitHub" />
             </Link>
           </div>

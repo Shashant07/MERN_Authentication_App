@@ -5,9 +5,9 @@ import { createContext } from "react";
 
 export const Context = createContext({
   isAuthenticated: false,
-  setIsAuthenticated: () => {},
+  setIsAuthenticated: () => { },
   user: null,
-  setUser: () => {},
+  setUser: () => { },
 });
 
 const Appwrapper = () => {
