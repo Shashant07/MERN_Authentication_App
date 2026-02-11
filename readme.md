@@ -99,8 +99,8 @@ MERN-AUTH/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/Shubhamsingh168/MERN-Auth.git
-cd MERN-Auth
+git clone https://github.com/Shashant07/MERN_Authentication_App.git
+cd MERN_Authentication_App
 ```
 
 ---
@@ -108,7 +108,7 @@ cd MERN-Auth
 ### 2️⃣ Backend Setup
 
 ```bash
-cd server
+cd backend
 npm install
 ```
 
@@ -137,7 +137,7 @@ npm run dev
 ### 3️⃣ Frontend Setup
 
 ```bash
-cd client
+cd frontend
 npm install
 npm run dev
 ```
