@@ -21,7 +21,7 @@ const ResetPassword = () => {
 
     try {
       const { data } = await axios.put(
-        `http://localhost:4000/api/v1/password/reset/${token}`,
+        `${import.meta.env.VITE_BACKEND_URL}/api/v1/password/reset/${token}`,
         { password, confirmPassword },
         {
           withCredentials: true,
@@ -68,7 +68,7 @@ const ResetPassword = () => {
             style={styles.input}
           />
           <button className="reset-btn" type="submit" style={styles.button}>
-             Reset Password
+            Reset Password
           </button>
         </form>
       </div>

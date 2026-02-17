@@ -2,7 +2,7 @@
 import axios from "axios";
 
 const axiosInstance = axios.create({
-  baseURL: "http://localhost:4000/", // 🔁 Replace with your real backend URL
+  baseURL: `${import.meta.env.VITE_BACKEND_URL}`, // 🔁 Replace with your real backend URL
   withCredentials: true,
 });
 
